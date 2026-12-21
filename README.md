@@ -55,6 +55,8 @@ Mostly free stuff. You don't need all of it.
 - **GO** — all 18 pass, or the exceptions are written down and accepted
 
 Sample output in `examples/sample-report.md` (made-up app, real format).
+Full guide — install per agent, what to give it, reading the report, re-running
+after fixes, FAQ — in [`docs/USAGE.md`](docs/USAGE.md).
 
 ## Rules the agents follow
 
