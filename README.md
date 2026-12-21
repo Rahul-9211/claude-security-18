@@ -1,5 +1,10 @@
 # prelaunch-security
 
+![18 agents](https://img.shields.io/badge/agents-18-blue)
+![parallel](https://img.shields.io/badge/runs-in%20parallel-green)
+![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![works with](https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor-orange)
+
 18 security checks I run before shipping anything. Packaged as an agent skill so
 Claude Code / Codex / Cursor / whatever I'm using that week can run them in parallel
 and give me a straight go / no-go instead of a wall of generic advice.
@@ -21,6 +26,22 @@ Each brief in `agents/` says what to look at, what to grep for, what to try on
 staging, and what counts as a pass. They all return the same output format on
 purpose — makes merging 18 reports less painful.
 
+
+## How a run looks
+
+```mermaid
+flowchart LR
+    A[You: run prelaunch-security] --> B[Recon: stack, routes, roles]
+    B --> C1[Agent 1: SQLi]
+    B --> C2[Agent 2: XSS]
+    B --> C3[Agents 3-17 ...]
+    B --> C4[Agent 18: Auth bypass]
+    C1 & C2 & C3 & C4 --> D[Merge + verify critical/high]
+    D --> E{GO / GO WITH FIXES / NO-GO}
+```
+
+All 18 run at the same time. Nobody waits for anybody.
+
 ## Use it
 
 ```bash
@@ -28,16 +49,85 @@ git clone https://github.com/Rahul-9211/prelaunch-security-18.git
 bash prelaunch-security-18/scripts/install.sh /path/to/your/app
 ```
 
-Then in your app repo:
+Then pick your agent:
 
-> run the prelaunch-security skill, staging is https://staging.example.com,
-> test accounts are in .env.test. report only, don't fix anything yet
+<details open>
+<summary><b>Claude Code</b></summary>
 
-Claude Code gets it as `/prelaunch-security` plus 18 subagents in `.claude/agents/`.
-Codex gets the skill in `.agents/skills/` and subagents in `.codex/agents/`.
-Cursor gets a rule. Anything else: point it at `SKILL.md` and `agents/`.
-If your agent can't run subagents in parallel it'll do 18 passes one by one —
-slower, same result.
+<br>
+
+The install script drops the skill in `.claude/skills/` and the 18 checks as
+subagents in `.claude/agents/`. In your app repo, just run:
+
+```
+/prelaunch-security
+```
+
+Or ask in plain words, with context (better results):
+
+```
+run the prelaunch-security skill. staging is https://staging.myapp.com,
+test accounts are in .env.test (user A, user B, admin). report only.
+```
+
+Claude launches all 18 subagents (`sec-01-sql-injection` … `sec-18-authentication-bypass`)
+in parallel, then merges and verifies. Want it in every project instead of one
+repo? Install to your home dir: `bash scripts/install.sh ~`
+
+Re-run single checks after fixes:
+
+```
+re-run agents 9 and 17 from prelaunch-security and confirm both are closed
+```
+
+</details>
+
+<details>
+<summary><b>Codex</b></summary>
+
+<br>
+
+Skill lands in `.agents/skills/`, subagents in `.codex/agents/*.toml`. Ask:
+
+```
+run the prelaunch-security skill, spawn all 18 agents in parallel.
+staging is https://staging.myapp.com, test accounts in .env.test. report only.
+```
+
+</details>
+
+<details>
+<summary><b>Cursor</b></summary>
+
+<br>
+
+Copy `.cursor/rules/prelaunch-security.mdc` from this repo into your app, then
+in chat:
+
+```
+@prelaunch-security run the full audit, staging is https://staging.myapp.com
+```
+
+</details>
+
+<details>
+<summary><b>Any other agent</b></summary>
+
+<br>
+
+Point it at the skill and let it read:
+
+```
+read SKILL.md in the prelaunch-security-18 repo and follow it.
+run the 18 briefs in agents/ in parallel if you can, otherwise one by one.
+```
+
+The briefs are plain markdown on purpose. No lock-in.
+
+</details>
+
+Full walkthrough — what to give it, reading the report, fixing, re-running,
+FAQ — in [`docs/USAGE.md`](docs/USAGE.md).
 
 Optional but recommended, run the scanners first and let the agents read the output:
 
@@ -55,8 +145,6 @@ Mostly free stuff. You don't need all of it.
 - **GO** — all 18 pass, or the exceptions are written down and accepted
 
 Sample output in `examples/sample-report.md` (made-up app, real format).
-Full guide — install per agent, what to give it, reading the report, re-running
-after fixes, FAQ — in [`docs/USAGE.md`](docs/USAGE.md).
 
 ## Rules the agents follow
 
