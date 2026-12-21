@@ -1,0 +1,7 @@
+---
+description: Pre-launch security audit — 18 parallel specialist agents with a GO/NO-GO launch gate
+alwaysApply: false
+---
+Read `SKILL.md` in this repo and follow it. Dispatch the 18 briefs in `agents/` in parallel
+(or as 18 independent passes), merge and verify findings, and report using `templates/report.md`.
+Authorized systems only; read-only first; staging for active probes; never print secret values.

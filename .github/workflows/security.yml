@@ -1,0 +1,17 @@
+name: prelaunch-security-static
+on: [pull_request, workflow_dispatch]
+permissions: { contents: read }
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: gitleaks (secrets, full history)
+        uses: gitleaks/gitleaks-action@v2
+      - name: semgrep (OWASP)
+        uses: semgrep/semgrep-action@v1
+        with: { config: "p/owasp-top-ten p/security-audit" }
+      - name: trivy (deps/secrets/misconfig)
+        uses: aquasecurity/trivy-action@master
+        with: { scan-type: fs, severity: HIGH,CRITICAL, exit-code: "1" }
