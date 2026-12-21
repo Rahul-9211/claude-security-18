@@ -18,8 +18,8 @@ treat a PASS as proof.
 ## Install
 
 ```bash
-git clone https://github.com/Rahul-9211/prelaunch-security-18.git
-bash prelaunch-security-18/scripts/install.sh /path/to/your/app
+git clone https://github.com/Rahul-9211/claude-security-18.git
+bash claude-security-18/scripts/install.sh /path/to/your/app
 ```
 
 That copies into your app repo:

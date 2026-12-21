@@ -45,8 +45,8 @@ All 18 run at the same time. Nobody waits for anybody.
 ## Use it
 
 ```bash
-git clone https://github.com/Rahul-9211/prelaunch-security-18.git
-bash prelaunch-security-18/scripts/install.sh /path/to/your/app
+git clone https://github.com/Rahul-9211/claude-security-18.git
+bash claude-security-18/scripts/install.sh /path/to/your/app
 ```
 
 Then pick your agent:
@@ -118,7 +118,7 @@ in chat:
 Point it at the skill and let it read:
 
 ```
-read SKILL.md in the prelaunch-security-18 repo and follow it.
+read SKILL.md in the claude-security-18 repo and follow it.
 run the 18 briefs in agents/ in parallel if you can, otherwise one by one.
 ```
 
