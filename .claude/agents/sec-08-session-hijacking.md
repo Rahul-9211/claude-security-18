@@ -1,10 +1,10 @@
 ---
 name: sec-08-session-hijacking
-description: Security check 8/18 — Session Hijacking. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 8/18 — Session Hijacking. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 08 — Session Hijacking
-Group: AI, Session & Keys · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: AI, Session & Keys · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Sessions cannot be stolen, fixed, or replayed; logout and password change actually kill them.

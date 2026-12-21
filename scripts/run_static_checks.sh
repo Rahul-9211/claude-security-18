@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Optional tooling pass for the prelaunch-security skill.
+# Optional tooling pass for the claude-security skill.
 # Runs whatever is installed, skips the rest. Read-only. Usage: ./run_static_checks.sh [repo-dir]
 set -u
 cd "${1:-.}" || exit 1

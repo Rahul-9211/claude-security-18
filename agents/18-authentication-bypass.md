@@ -1,5 +1,5 @@
 # Agent 18 — Authentication Bypass
-Group: Roles & Login · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Roles & Login · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 There is no way in without valid credentials — including reset, OTP, OAuth, and 'magic' flows.

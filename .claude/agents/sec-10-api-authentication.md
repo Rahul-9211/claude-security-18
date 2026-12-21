@@ -1,10 +1,10 @@
 ---
 name: sec-10-api-authentication
-description: Security check 10/18 — API Authentication. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 10/18 — API Authentication. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 10 — API Authentication
-Group: API & Payments · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: API & Payments · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Every API endpoint authenticates, and object-level access is checked per user/tenant (no IDOR/BOLA).

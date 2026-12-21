@@ -1,10 +1,10 @@
 ---
 name: sec-12-webhook-verification
-description: Security check 12/18 — Webhook Verification. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 12/18 — Webhook Verification. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 12 — Webhook Verification
-Group: API & Payments · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: API & Payments · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Only genuine, fresh, non-replayed webhooks from the provider can change state (especially payments).

@@ -1,5 +1,5 @@
 # Agent 13 — Public Storage & Data Exposure
-Group: Files & Forms · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Files & Forms · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No bucket, backup, log, or directory listing exposes private data.

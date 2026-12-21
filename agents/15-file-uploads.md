@@ -1,5 +1,5 @@
 # Agent 15 — File Uploads
-Group: Files & Forms · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Files & Forms · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Uploaded files cannot execute, escape their folder, or attack other users.

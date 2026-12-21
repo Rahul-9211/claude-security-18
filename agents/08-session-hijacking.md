@@ -1,5 +1,5 @@
 # Agent 08 — Session Hijacking
-Group: AI, Session & Keys · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: AI, Session & Keys · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Sessions cannot be stolen, fixed, or replayed; logout and password change actually kill them.

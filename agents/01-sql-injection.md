@@ -1,5 +1,5 @@
 # Agent 01 — SQL Injection
-Group: Database & Browser · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Database & Browser · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No user input can change the structure of a database query.

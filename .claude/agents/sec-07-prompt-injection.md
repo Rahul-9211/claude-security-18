@@ -1,10 +1,10 @@
 ---
 name: sec-07-prompt-injection
-description: Security check 7/18 — Prompt Injection (AI). Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 7/18 — Prompt Injection (AI). Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 07 — Prompt Injection (AI)
-Group: AI, Session & Keys · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: AI, Session & Keys · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Untrusted text cannot hijack the AI's instructions, tools, or data access.

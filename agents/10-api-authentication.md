@@ -1,5 +1,5 @@
 # Agent 10 — API Authentication
-Group: API & Payments · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: API & Payments · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Every API endpoint authenticates, and object-level access is checked per user/tenant (no IDOR/BOLA).

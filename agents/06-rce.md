@@ -1,5 +1,5 @@
 # Agent 06 — Remote Code Execution (RCE)
-Group: Server & Network · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Server & Network · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No input reaches a shell, eval, template engine, or unsafe deserializer.

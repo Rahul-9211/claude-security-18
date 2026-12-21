@@ -1,5 +1,5 @@
 # Agent 12 — Webhook Verification
-Group: API & Payments · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: API & Payments · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Only genuine, fresh, non-replayed webhooks from the provider can change state (especially payments).

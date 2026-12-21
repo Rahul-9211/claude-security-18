@@ -1,10 +1,10 @@
 ---
 name: sec-02-xss
-description: Security check 2/18 — Cross-Site Scripting (XSS). Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 2/18 — Cross-Site Scripting (XSS). Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 02 — Cross-Site Scripting (XSS)
-Group: Database & Browser · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Database & Browser · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No user-controlled content executes as script in another user's (or admin's) browser.

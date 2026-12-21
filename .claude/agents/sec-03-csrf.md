@@ -1,10 +1,10 @@
 ---
 name: sec-03-csrf
-description: Security check 3/18 — Cross-Site Request Forgery (CSRF). Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 3/18 — Cross-Site Request Forgery (CSRF). Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 03 — Cross-Site Request Forgery (CSRF)
-Group: Database & Browser · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Database & Browser · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 A third-party site cannot make a logged-in browser perform state-changing actions.

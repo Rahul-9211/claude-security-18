@@ -1,10 +1,10 @@
 ---
 name: sec-14-input-validation
-description: Security check 14/18 — Input Validation. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 14/18 — Input Validation. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 14 — Input Validation
-Group: Files & Forms · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Files & Forms · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 All input is validated server-side for type, length, range, and format — client validation is only UX.

@@ -1,5 +1,5 @@
 # Agent 16 — AI Permissions & Tool Safety
-Group: AI, Session & Keys · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: AI, Session & Keys · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 The AI can only do what the requesting user is allowed to do — nothing more, ever.

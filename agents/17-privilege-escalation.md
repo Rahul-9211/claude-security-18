@@ -1,5 +1,5 @@
 # Agent 17 — Privilege Escalation
-Group: Roles & Login · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Roles & Login · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Users cannot become admin, cross tenants, or gain features they did not pay for.

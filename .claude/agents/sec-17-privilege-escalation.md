@@ -1,10 +1,10 @@
 ---
 name: sec-17-privilege-escalation
-description: Security check 17/18 — Privilege Escalation. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 17/18 — Privilege Escalation. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 17 — Privilege Escalation
-Group: Roles & Login · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Roles & Login · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Users cannot become admin, cross tenants, or gain features they did not pay for.

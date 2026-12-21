@@ -1,10 +1,10 @@
 ---
 name: sec-13-public-storage
-description: Security check 13/18 — Public Storage & Data Exposure. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 13/18 — Public Storage & Data Exposure. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 13 — Public Storage & Data Exposure
-Group: Files & Forms · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Files & Forms · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No bucket, backup, log, or directory listing exposes private data.

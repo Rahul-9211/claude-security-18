@@ -1,5 +1,5 @@
 # Agent 09 — Secret API Keys & Secrets
-Group: AI, Session & Keys · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: AI, Session & Keys · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No secret is in code, git history, client bundles, mobile apps, or logs — and leaked ones are rotated.

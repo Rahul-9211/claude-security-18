@@ -1,10 +1,10 @@
 ---
 name: sec-18-authentication-bypass
-description: Security check 18/18 — Authentication Bypass. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 18/18 — Authentication Bypass. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 18 — Authentication Bypass
-Group: Roles & Login · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Roles & Login · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 There is no way in without valid credentials — including reset, OTP, OAuth, and 'magic' flows.

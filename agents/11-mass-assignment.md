@@ -1,5 +1,5 @@
 # Agent 11 — Mass Assignment
-Group: API & Payments · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: API & Payments · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Clients cannot set fields they should never control (role, balance, verified, tenant, price).

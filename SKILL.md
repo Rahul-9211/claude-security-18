@@ -1,9 +1,9 @@
 ---
-name: prelaunch-security
+name: claude-security
 description: Pre-launch security check. Runs 18 specialist agents in parallel (SQL injection, XSS, CSRF, SSRF, CORS, RCE, prompt injection, session hijacking, secret keys, API auth, mass assignment, webhooks, public storage, input validation, file uploads, AI permissions, privilege escalation, auth bypass) and ends with a GO / NO-GO call. Use before shipping a website, SaaS, API or AI product, before a big release, or when asked for a security audit.
 ---
 
-# prelaunch-security
+# claude-security
 
 You're the lead on this, not the whole team. Don't try to audit everything
 yourself in one pass — split it across the 18 briefs in `agents/`, run them

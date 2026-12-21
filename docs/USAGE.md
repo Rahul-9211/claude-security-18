@@ -1,4 +1,4 @@
-# How to use prelaunch-security
+# How to use claude-security
 
 Full guide. README has the 2-minute version; this is the rest.
 
@@ -23,14 +23,14 @@ bash claude-security-18/scripts/install.sh /path/to/your/app
 ```
 
 That copies into your app repo:
-- `.claude/skills/prelaunch-security/` + 18 subagents in `.claude/agents/`
-- `.agents/skills/prelaunch-security/` (Codex and friends)
+- `.claude/skills/claude-security/` + 18 subagents in `.claude/agents/`
+- `.agents/skills/claude-security/` (Codex and friends)
 - `.codex/agents/*.toml` (Codex subagents)
 
 Commit those folders if you want the whole team to have it. Or install to your
 home dir instead (`bash scripts/install.sh ~`) to have it in every project.
 
-Cursor: copy `.cursor/rules/prelaunch-security.mdc` from this repo into your app.
+Cursor: copy `.cursor/rules/claude-security.mdc` from this repo into your app.
 Anything else (Copilot, Gemini, some new agent): just tell it to read `SKILL.md`
 in this repo and follow it. The briefs are plain markdown on purpose.
 
@@ -39,12 +39,12 @@ in this repo and follow it. The briefs are plain markdown on purpose.
 Claude Code:
 
 ```
-/prelaunch-security
+/claude-security
 ```
 
 Codex / Cursor / others, just ask:
 
-> run the prelaunch-security skill. staging is https://staging.myapp.com,
+> run the claude-security skill. staging is https://staging.myapp.com,
 > test accounts are in .env.test (user A, user B, admin). report only.
 
 Things worth telling the agent up front, saves a round of questions:
@@ -92,7 +92,7 @@ anything else — deleting it from git is not rotation.
 Then re-run only the agents whose findings you fixed, plus ask for a quick
 regression pass:
 
-> re-run agents 9 and 17 from prelaunch-security, I fixed the key leak and
+> re-run agents 9 and 17 from claude-security, I fixed the key leak and
 > the admin route. confirm both are actually closed.
 
 Nothing counts as fixed until it's been re-tested. That's the whole point of

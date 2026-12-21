@@ -1,5 +1,5 @@
 # Agent 05 — CORS Misconfiguration
-Group: Server & Network · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Server & Network · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Only trusted origins can read authenticated API responses cross-origin.

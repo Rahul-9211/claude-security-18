@@ -1,10 +1,10 @@
 ---
 name: sec-09-secret-api-keys
-description: Security check 9/18 — Secret API Keys & Secrets. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 9/18 — Secret API Keys & Secrets. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 09 — Secret API Keys & Secrets
-Group: AI, Session & Keys · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: AI, Session & Keys · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No secret is in code, git history, client bundles, mobile apps, or logs — and leaked ones are rotated.

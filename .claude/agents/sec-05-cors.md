@@ -1,10 +1,10 @@
 ---
 name: sec-05-cors
-description: Security check 5/18 — CORS Misconfiguration. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 5/18 — CORS Misconfiguration. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 05 — CORS Misconfiguration
-Group: Server & Network · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Server & Network · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Only trusted origins can read authenticated API responses cross-origin.

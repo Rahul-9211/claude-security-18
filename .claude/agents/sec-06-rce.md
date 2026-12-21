@@ -1,10 +1,10 @@
 ---
 name: sec-06-rce
-description: Security check 6/18 — Remote Code Execution (RCE). Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 6/18 — Remote Code Execution (RCE). Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 06 — Remote Code Execution (RCE)
-Group: Server & Network · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Server & Network · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No input reaches a shell, eval, template engine, or unsafe deserializer.

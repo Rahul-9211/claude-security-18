@@ -1,10 +1,10 @@
 ---
 name: sec-01-sql-injection
-description: Security check 1/18 — SQL Injection. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 1/18 — SQL Injection. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 01 — SQL Injection
-Group: Database & Browser · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Database & Browser · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 No user input can change the structure of a database query.

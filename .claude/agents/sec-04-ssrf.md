@@ -1,10 +1,10 @@
 ---
 name: sec-04-ssrf
-description: Security check 4/18 — Server-Side Request Forgery (SSRF). Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 4/18 — Server-Side Request Forgery (SSRF). Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 04 — Server-Side Request Forgery (SSRF)
-Group: Server & Network · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Server & Network · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 The server never fetches attacker-chosen internal or metadata URLs.

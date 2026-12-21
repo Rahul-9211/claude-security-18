@@ -1,10 +1,10 @@
 ---
 name: sec-15-file-uploads
-description: Security check 15/18 — File Uploads. Runs in parallel with the other 17 checks in prelaunch-security. Read-only.
+description: Security check 15/18 — File Uploads. Runs in parallel with the other 17 checks in claude-security. Read-only.
 ---
 
 # Agent 15 — File Uploads
-Group: Files & Forms · One of 18 checks in the prelaunch-security skill. See SKILL.md.
+Group: Files & Forms · One of 18 checks in the claude-security skill. See SKILL.md.
 
 ## What you're checking
 Uploaded files cannot execute, escape their folder, or attack other users.

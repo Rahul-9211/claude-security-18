@@ -1,4 +1,4 @@
-# prelaunch-security
+# claude-security
 
 ![18 agents](https://img.shields.io/badge/agents-18-blue)
 ![parallel](https://img.shields.io/badge/runs-in%20parallel-green)
@@ -31,7 +31,7 @@ purpose — makes merging 18 reports less painful.
 
 ```mermaid
 flowchart LR
-    A[You: run prelaunch-security] --> B[Recon: stack, routes, roles]
+    A[You: run claude-security] --> B[Recon: stack, routes, roles]
     B --> C1[Agent 1: SQLi]
     B --> C2[Agent 2: XSS]
     B --> C3[Agents 3-17 ...]
@@ -60,13 +60,13 @@ The install script drops the skill in `.claude/skills/` and the 18 checks as
 subagents in `.claude/agents/`. In your app repo, just run:
 
 ```
-/prelaunch-security
+/claude-security
 ```
 
 Or ask in plain words, with context (better results):
 
 ```
-run the prelaunch-security skill. staging is https://staging.myapp.com,
+run the claude-security skill. staging is https://staging.myapp.com,
 test accounts are in .env.test (user A, user B, admin). report only.
 ```
 
@@ -77,7 +77,7 @@ repo? Install to your home dir: `bash scripts/install.sh ~`
 Re-run single checks after fixes:
 
 ```
-re-run agents 9 and 17 from prelaunch-security and confirm both are closed
+re-run agents 9 and 17 from claude-security and confirm both are closed
 ```
 
 </details>
@@ -90,7 +90,7 @@ re-run agents 9 and 17 from prelaunch-security and confirm both are closed
 Skill lands in `.agents/skills/`, subagents in `.codex/agents/*.toml`. Ask:
 
 ```
-run the prelaunch-security skill, spawn all 18 agents in parallel.
+run the claude-security skill, spawn all 18 agents in parallel.
 staging is https://staging.myapp.com, test accounts in .env.test. report only.
 ```
 
@@ -101,11 +101,11 @@ staging is https://staging.myapp.com, test accounts in .env.test. report only.
 
 <br>
 
-Copy `.cursor/rules/prelaunch-security.mdc` from this repo into your app, then
+Copy `.cursor/rules/claude-security.mdc` from this repo into your app, then
 in chat:
 
 ```
-@prelaunch-security run the full audit, staging is https://staging.myapp.com
+@claude-security run the full audit, staging is https://staging.myapp.com
 ```
 
 </details>
